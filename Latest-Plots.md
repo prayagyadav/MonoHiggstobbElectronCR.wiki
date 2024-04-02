@@ -207,12 +207,14 @@
 <table class="tg">
 <tbody>
 
+  <!--- Description --->
   <tr>
     <td class="tg-0pky">withoutvetos</td>
     <td class="tg-0pky">minusHEM</td>
     <td class="tg-0pky">Full</td>
   </tr>
 
+  <!--- Electron_pT --->
   <tr>
     <td class="tg-0pky">
         <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_pTwithoutvetos_BCatTope_2018.png">
@@ -227,6 +229,97 @@
     <td class="tg-0pky">
         <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_pT_BCatTope_2018.png">
             <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_pT_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+  </tr>
+
+  <!--- Electron_Eta --->
+  <tr>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_Etawithoutvetos_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_Etawithoutvetos_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_EtaminusHEM_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_EtaminusHEM_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Eta_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Eta_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+  </tr>
+
+  <!--- Electron_Phi --->
+  <tr>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_Phiwithoutvetos_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_Phiwithoutvetos_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_PhiminusHEM_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_PhiminusHEM_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Phi_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Phi_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+  </tr>
+
+</tbody>
+</table>
+
+### N-1 MET plots
+
+<table class="tg">
+<tbody>
+
+  <!--- Description --->
+  <tr>
+    <td class="tg-0pky">withoutvetos</td>
+    <td class="tg-0pky">minusHEM</td>
+    <td class="tg-0pky">Full</td>
+  </tr>
+
+  <!--- MET --->
+  <tr>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_MET_pTwithoutvetos_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_MET_pTwithoutvetos_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_MET_pTminusHEM_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_MET_pTminusHEM_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_pT_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_pT_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+  </tr>
+
+  <!--- MET Phi --->
+  <tr>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_MET_Phiwithoutvetos_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_MET_Phiwithoutvetos_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_MET_PhiminusHEM_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_MET_PhiminusHEM_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_Phi_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_Phi_BCatTope_2018.png" width="100%" />
         </a>
     </td>
   </tr>
