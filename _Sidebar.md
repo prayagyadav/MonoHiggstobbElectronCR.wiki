@@ -1,2 +1,2 @@
-### Latest Plots
-### Old Plots
+### [[Latest Plots|Latest Plots]]
+### [[Old Plots|Old Plots]]
