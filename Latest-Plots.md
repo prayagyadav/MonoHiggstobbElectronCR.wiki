@@ -1,6 +1,6 @@
 # 2018 Top Control Region Single Electron Boosted Category Plots
 
-### Cutflow
+## Cutflow
 <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Cutflow_BCat_CRTope_plot_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Cutflow_BCat_CRTope_plot_2018.png" width="45%" />
 </a>
@@ -109,7 +109,7 @@
 </tbody>
 </table>
 
-### Electron Kinematics
+## Electron Kinematics
 <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_pT_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_pT_BCatTope_2018.png" width="33%" />
 </a>
@@ -120,7 +120,7 @@
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Phi_BCatTope_2018.png" width="33%" />
 </a>
 
-### MET
+## MET
 <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_pT_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_pT_BCatTope_2018.png" width="33%" />
 </a>
@@ -128,7 +128,7 @@
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_Phi_BCatTope_2018.png" width="33%" />
 </a>
 
-### Recoil
+## Recoil
 <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Recoil_BCatTope_2018.png"> 
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Recoil_BCatTope_2018.png" width="33%" />
 </a>
@@ -136,7 +136,7 @@
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Recoil_Phi_BCatTope_2018.png" width="33%" />
 </a>
 
-### Fatjet
+## Fatjet
 <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_pT_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_pT_BCatTope_2018.png" width="33%" />
 </a>
@@ -149,5 +149,89 @@
 <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_Msd_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_Msd_BCatTope_2018.png" width="33%" />
 </a>
+
+## N-1 plots
+<table class="tg">
+<tbody>
+
+  <tr>
+    <td class="tg-0pky">Categories</td>
+    <td class="tg-0pky">Description</td>
+  </tr>
+  
+  <tr>
+    <td class="tg-0pky">Full</td>
+    <td class="tg-0pky">All the cuts as given in the cutflow section</td>
+  </tr>
+
+  <tr>
+    <td class="tg-0pky">minusHEM</td>
+    <td class="tg-0pky">Every cut except the HEM veto
+        <table class="tg">
+        <tbody>
+            <tr>
+                <td class="tg-0pky">HEM-veto</td>
+            </tr>
+        </tbody>
+        </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="tg-0pky">withoutvetos</td>
+    <td class="tg-0pky">Every cut except these vetoes
+        <table class="tg">
+        <tbody>
+            <tr>
+                <td class="tg-0pky">MET-Filter</td>
+            </tr>
+            <tr>
+                <td class="tg-0pky">$N_{tau}=0$</td>
+            </tr>
+            <tr>
+                <td class="tg-0pky">$N_{\gamma}=0$</td>
+            </tr>
+            <tr>
+                <td class="tg-0pky">HEM-veto</td>
+            </tr>
+        </tbody>
+        </table>
+    </td>
+  </tr>
+
+</tbody>
+</table>
+
+### N-1 Electron plots
+
+<table class="tg">
+<tbody>
+
+  <tr>
+    <td class="tg-0pky">withoutvetos</td>
+    <td class="tg-0pky">minusHEM</td>
+    <td class="tg-0pky">Full</td>
+  </tr>
+
+  <tr>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_pTwithoutvetos_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_pTwithoutvetos_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_pTminusHEM_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/debug_Electron_pTminusHEM_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+    <td class="tg-0pky">
+        <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_pT_BCatTope_2018.png">
+            <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_pT_BCatTope_2018.png" width="100%" />
+        </a>
+    </td>
+  </tr>
+
+</tbody>
+</table>
 
 For a detailed list of plots visit [this](https://pages.hep.wisc.edu/~bsahu/PRAYAG/plots/ver6/boosted/e/).
