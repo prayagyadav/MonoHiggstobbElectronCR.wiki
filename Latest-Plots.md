@@ -1,7 +1,9 @@
 # 2018 Top Control Region Single Electron Boosted Category Plots
 
 ### Cutflow
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Cutflow_BCat_CRTope_plot_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Cutflow_BCat_CRTope_plot_2018.png" width="45%" />
+</a>
 
 <table class="tg">
 <tbody>
@@ -36,7 +38,7 @@
   </tr>
   <tr>
     <td class="tg-0pky">3</td>
-    <td class="tg-0pky">N(FatJet)=1</td>
+    <td class="tg-0pky">$N_{FatJet}$=1</td>
     <td class="tg-0pky">1.01e+05</td>
     <td class="tg-0pky">7.93e+04</td>
     <td class="tg-0pky">1.276</td>
@@ -108,22 +110,44 @@
 </table>
 
 ### Electron Kinematics
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_pT_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_pT_BCatTope_2018.png" width="33%" />
+</a>
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Eta_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Eta_BCatTope_2018.png" width="33%" />
+</a>
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Phi_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Electron_Phi_BCatTope_2018.png" width="33%" />
+</a>
 
 ### MET
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_pT_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_pT_BCatTope_2018.png" width="33%" />
+</a>
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_Phi_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/MET_Phi_BCatTope_2018.png" width="33%" />
+</a>
 
-### Recoil 
+### Recoil
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Recoil_BCatTope_2018.png"> 
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Recoil_BCatTope_2018.png" width="33%" />
+</a>
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Recoil_Phi_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/Recoil_Phi_BCatTope_2018.png" width="33%" />
+</a>
 
 ### Fatjet
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_pT_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_pT_BCatTope_2018.png" width="33%" />
+</a>
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_Eta_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_Eta_BCatTope_2018.png" width="33%" />
+</a>
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_Phi_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_Phi_BCatTope_2018.png" width="33%" />
+</a>
+<a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_Msd_BCatTope_2018.png">
 <img src="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver6/boosted/e/FJet_Msd_BCatTope_2018.png" width="33%" />
+</a>
 
 For a detailed list of plots visit [this](https://pages.hep.wisc.edu/~bsahu/PRAYAG/plots/ver6/boosted/e/).
