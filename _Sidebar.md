@@ -1,2 +1,2 @@
-### [[Latest Plots|Latest Plots (Version 6)]]
+### [[Latest Plots|Latest Plots]
 ### [[Old Plots|Old Plots]]
