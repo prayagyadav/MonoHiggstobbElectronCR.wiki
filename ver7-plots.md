@@ -108,6 +108,7 @@
   </tr>
 </tbody>
 </table>
+Note: The Cutflow does not have scale factors applied.
 
 ## Electron Kinematics
 <a href="https://github.com/prayagyadav/shivani_code/blob/master/plots/ver7/boosted/e/Electron_pT_BCatTope_2018.png">
