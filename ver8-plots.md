@@ -23,88 +23,81 @@
     <td class="tg-0pky">3.135</td>
   </tr>
   <tr>
-    <td class="tg-0pky">1</td>
-    <td class="tg-0pky">MET-Trigger</td>
-    <td class="tg-0pky">1.45e+08</td>
-    <td class="tg-0pky">1.14e+07</td>
-    <td class="tg-0pky">12.771</td>
-  </tr>
-  <tr>
     <td class="tg-0pky">2</td>
     <td class="tg-0pky">Electron-Trigger</td>
-    <td class="tg-0pky">8.41e+05</td>
-    <td class="tg-0pky">5.98e+05</td>
-    <td class="tg-0pky">1.404</td>
+    <td class="tg-0pky">1.12e+06</td>
+    <td class="tg-0pky">1.30e+07</td>
+    <td class="tg-0pky">0.087</td>
   </tr>
   <tr>
     <td class="tg-0pky">3</td>
     <td class="tg-0pky">$N_{FatJet}$=1</td>
-    <td class="tg-0pky">1.01e+05</td>
-    <td class="tg-0pky">7.93e+04</td>
-    <td class="tg-0pky">1.276</td>
+    <td class="tg-0pky">1.29e+05</td>
+    <td class="tg-0pky">4.25e+05</td>
+    <td class="tg-0pky">0.305</td>
   </tr>
   <tr>
     <td class="tg-0pky">4</td>
     <td class="tg-0pky">$N_{IsoAddjet}\leq$</td>
-    <td class="tg-0pky">7.45e+04</td>
-    <td class="tg-0pky">5.84e+04</td>
-    <td class="tg-0pky">1.275</td>
+    <td class="tg-0pky">9.32e+04</td>
+    <td class="tg-0pky">2.88e+05</td>
+    <td class="tg-0pky">0.323</td>
   </tr>
   <tr>
     <td class="tg-0pky">5</td>
     <td class="tg-0pky">$N_{IsoLooseBtagjet}=1$</td>
-    <td class="tg-0pky">2.40e+04</td>
-    <td class="tg-0pky">2.08e+04</td>
-    <td class="tg-0pky">1.150</td>
+    <td class="tg-0pky">3.10e+04</td>
+    <td class="tg-0pky">1.20e+05</td>
+    <td class="tg-0pky">0.259</td>
   </tr>
   <tr>
     <td class="tg-0pky">6</td>
     <td class="tg-0pky">$N_{e}=1$</td>
-    <td class="tg-0pky">1.39e+04</td>
-    <td class="tg-0pky">1.52e+04</td>
-    <td class="tg-0pky">0.912</td>
+    <td class="tg-0pky">1.78e+04</td>
+    <td class="tg-0pky">9.35e+04</td>
+    <td class="tg-0pky">0.190</td>
   </tr>
   <tr>
     <td class="tg-0pky">7</td>
     <td class="tg-0pky">$p^{miss}_T>50$ GeV</td>
-    <td class="tg-0pky">1.37e+04</td>
-    <td class="tg-0pky">1.51e+04</td>
-    <td class="tg-0pky">0.902</td>
+    <td class="tg-0pky">1.74e+04</td>
+    <td class="tg-0pky">6.94e+04</td>
+    <td class="tg-0pky">0.251</td>
   </tr>
   <tr>
     <td class="tg-0pky">8</td>
     <td class="tg-0pky">Recoil $>250$ GeV</td>
-    <td class="tg-0pky">9.36e+03</td>
-    <td class="tg-0pky">1.04e+04</td>
-    <td class="tg-0pky">0.899</td>
+    <td class="tg-0pky">1.07e+04</td>
+    <td class="tg-0pky">2.17e+04</td>
+    <td class="tg-0pky">0.495</td>
   </tr>
   <tr>
     <td class="tg-0pky">9</td>
     <td class="tg-0pky">MET-Filter</td>
-    <td class="tg-0pky">9.35e+03</td>
-    <td class="tg-0pky">1.04e+04</td>
-    <td class="tg-0pky">0.899</td>
+    <td class="tg-0pky">1.07e+04</td>
+    <td class="tg-0pky">2.17e+04</td>
+    <td class="tg-0pky">0.495</td>
   </tr>
   <tr>
     <td class="tg-0pky">10</td>
     <td class="tg-0pky">$N_{tau}=0$</td>
-    <td class="tg-0pky">9.18e+03</td>
-    <td class="tg-0pky">1.03e+04</td>
-    <td class="tg-0pky">0.892</td>
+    <td class="tg-0pky">1.05e+04</td>
+    <td class="tg-0pky">2.15e+04</td>
+    <td class="tg-0pky">0.491</td>
   </tr>
   <tr>
     <td class="tg-0pky">11</td>
     <td class="tg-0pky">$N_{\gamma}=0$</td>
-    <td class="tg-0pky">9.11e+03</td>
-    <td class="tg-0pky">1.02e+04</td>
-    <td class="tg-0pky">0.890</td>
+    <td class="tg-0pky">1.05e+04</td>
+    <td class="tg-0pky">2.14e+04</td>
+    <td class="tg-0pky">0.489</td>
   </tr>
   <tr>
     <td class="tg-0pky">12</td>
     <td class="tg-0pky">HEM-veto</td>
-    <td class="tg-0pky">8.31e+03</td>
-    <td class="tg-0pky">9.63e+03</td>
-    <td class="tg-0pky">0.863</td>
+    <td class="tg-0pky">9.46e+03</td>
+    <td class="tg-0pky">2.01e+04</td>
+    <td class="tg-0pky">0.471</td>
   </tr>
 </tbody>
 </table>
