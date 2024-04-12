@@ -100,9 +100,18 @@
     <td class="tg-0pky">0.471</td>
   </tr>
 </tbody>
+
+
 </table>
 <table class="tg">
 <thead>
+  <tr>
+    <td class="tg-0pky">Cut Order</td>
+    <td class="tg-0pky">Name</td>
+    <td class="tg-0pky">Data</td>
+    <td class="tg-0pky">MC</td>
+    <td class="tg-0pky">Data/MC</td>
+  </tr>
   <tr>
     <th class="tg-0pky">0</th>
     <th class="tg-0pky">NoCut</th>
@@ -188,13 +197,6 @@
     <td class="tg-0pky">2.01e+04</td>
     <td class="tg-0pky">2.01e+04</td>
     <td class="tg-0pky">1.001</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky"></td>
-    <td class="tg-0pky"></td>
-    <td class="tg-0pky"></td>
-    <td class="tg-0pky"></td>
-    <td class="tg-0pky"></td>
   </tr>
 </tbody>
 </table>
