@@ -113,6 +113,7 @@
     <td class="tg-0pky">Data/MC</td>
   </tr>
 </thead>
+<tbody>
   <tr>
     <th class="tg-0pky">0</th>
     <th class="tg-0pky">NoCut</th>
@@ -120,7 +121,6 @@
     <th class="tg-0pky">8.74e+07</th>
     <th class="tg-0pky">15.933</th>
   </tr>
-<tbody>
   <tr>
     <td class="tg-0pky">1</td>
     <td class="tg-0pky">MET-Filter</td>
