@@ -5,102 +5,7 @@
 <img src="https://github.com/prayagyadav/MonoHiggstobbElectronCR/blob/master/plots/ver9/boosted/e/Cutflow_BCat_CRTope_plot_2018.png" width="45%" />
 </a>
 
-<table class="tg">
-<tbody>
-
- <tr>
-    <td class="tg-0pky">Cut Order</td>
-    <td class="tg-0pky">Name</td>
-    <td class="tg-0pky">Data</td>
-    <td class="tg-0pky">MC</td>
-    <td class="tg-0pky">Data/MC</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">0</td>
-    <td class="tg-0pky">NoCut</td>
-    <td class="tg-0pky">1.39e+09</td>
-    <td class="tg-0pky">8.74e+07</td>
-    <td class="tg-0pky">3.135</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">2</td>
-    <td class="tg-0pky">Electron-Trigger</td>
-    <td class="tg-0pky">1.12e+06</td>
-    <td class="tg-0pky">1.30e+07</td>
-    <td class="tg-0pky">0.087</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">3</td>
-    <td class="tg-0pky">$N_{FatJet}$=1</td>
-    <td class="tg-0pky">1.29e+05</td>
-    <td class="tg-0pky">4.25e+05</td>
-    <td class="tg-0pky">0.305</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">4</td>
-    <td class="tg-0pky">$N_{IsoAddjet}\leq$</td>
-    <td class="tg-0pky">9.32e+04</td>
-    <td class="tg-0pky">2.88e+05</td>
-    <td class="tg-0pky">0.323</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">5</td>
-    <td class="tg-0pky">$N_{IsoLooseBtagjet}=1$</td>
-    <td class="tg-0pky">3.10e+04</td>
-    <td class="tg-0pky">1.20e+05</td>
-    <td class="tg-0pky">0.259</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">6</td>
-    <td class="tg-0pky">$N_{e}=1$</td>
-    <td class="tg-0pky">1.78e+04</td>
-    <td class="tg-0pky">9.35e+04</td>
-    <td class="tg-0pky">0.190</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">7</td>
-    <td class="tg-0pky">$p^{miss}_T>50$ GeV</td>
-    <td class="tg-0pky">1.74e+04</td>
-    <td class="tg-0pky">6.94e+04</td>
-    <td class="tg-0pky">0.251</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">8</td>
-    <td class="tg-0pky">Recoil $>250$ GeV</td>
-    <td class="tg-0pky">1.07e+04</td>
-    <td class="tg-0pky">2.17e+04</td>
-    <td class="tg-0pky">0.495</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">9</td>
-    <td class="tg-0pky">MET-Filter</td>
-    <td class="tg-0pky">1.07e+04</td>
-    <td class="tg-0pky">2.17e+04</td>
-    <td class="tg-0pky">0.495</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">10</td>
-    <td class="tg-0pky">$N_{tau}=0$</td>
-    <td class="tg-0pky">1.05e+04</td>
-    <td class="tg-0pky">2.15e+04</td>
-    <td class="tg-0pky">0.491</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">11</td>
-    <td class="tg-0pky">$N_{\gamma}=0$</td>
-    <td class="tg-0pky">1.05e+04</td>
-    <td class="tg-0pky">2.14e+04</td>
-    <td class="tg-0pky">0.489</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">12</td>
-    <td class="tg-0pky">HEM-veto</td>
-    <td class="tg-0pky">9.46e+03</td>
-    <td class="tg-0pky">2.01e+04</td>
-    <td class="tg-0pky">0.471</td>
-  </tr>
-</tbody>
-
+NOTE: The Cutflow does not have scale factors applied! Working on that!
 
 </table>
 <table class="tg">
@@ -200,7 +105,6 @@
   </tr>
 </tbody>
 </table>
-Note: The Cutflow does not have scale factors applied.
 
 ## Electron Kinematics
 <a href="https://github.com/prayagyadav/MonoHiggstobbElectronCR/blob/master/plots/ver9/boosted/e/Electron_pT_BCatTope_2018.png">
