@@ -18,7 +18,7 @@
   <tr>
     <td class="tg-0pky">0</td>
     <td class="tg-0pky">NoCut</td>
-    <td class="tg-0pky">2.74e+08</td>
+    <td class="tg-0pky">1.39e+09</td>
     <td class="tg-0pky">8.74e+07</td>
     <td class="tg-0pky">3.135</td>
   </tr>
@@ -98,6 +98,103 @@
     <td class="tg-0pky">9.46e+03</td>
     <td class="tg-0pky">2.01e+04</td>
     <td class="tg-0pky">0.471</td>
+  </tr>
+</tbody>
+</table>
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-0pky">0</th>
+    <th class="tg-0pky">NoCut</th>
+    <th class="tg-0pky">1.39e+09</th>
+    <th class="tg-0pky">8.74e+07</th>
+    <th class="tg-0pky">15.933</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">1</td>
+    <td class="tg-0pky">MET-Filter</td>
+    <td class="tg-0pky">1.38e+09</td>
+    <td class="tg-0pky">1.30e+07</td>
+    <td class="tg-0pky">106.471</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">2</td>
+    <td class="tg-0pky">Electron-Trigger</td>
+    <td class="tg-0pky">6.25e+08</td>
+    <td class="tg-0pky">4.25e+05</td>
+    <td class="tg-0pky">1472.111</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">3</td>
+    <td class="tg-0pky">N(FatJet)=1</td>
+    <td class="tg-0pky">1.04e+06</td>
+    <td class="tg-0pky">2.88e+05</td>
+    <td class="tg-0pky">3.609</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">4</td>
+    <td class="tg-0pky">$N_{IsoAddjet}\leq2$</td>
+    <td class="tg-0pky">7.43e+05</td>
+    <td class="tg-0pky">1.20e+05</td>
+    <td class="tg-0pky">6.216</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">5</td>
+    <td class="tg-0pky">$N_{IsoLooseBtagjet}=1$</td>
+    <td class="tg-0pky">2.42e+05</td>
+    <td class="tg-0pky">9.35e+04</td>
+    <td class="tg-0pky">2.586</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">6</td>
+    <td class="tg-0pky">$N_{e}=1$ and $N_{\mu}=0$</td>
+    <td class="tg-0pky">1.15e+05</td>
+    <td class="tg-0pky">6.94e+04</td>
+    <td class="tg-0pky">1.660</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">7</td>
+    <td class="tg-0pky">$p_{T}^{miss}&gt;50$GeV</td>
+    <td class="tg-0pky">7.89e+04</td>
+    <td class="tg-0pky">2.17e+04</td>
+    <td class="tg-0pky">3.632</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">8</td>
+    <td class="tg-0pky">Recoil$&gt;250$GeV</td>
+    <td class="tg-0pky">2.34e+04</td>
+    <td class="tg-0pky">2.17e+04</td>
+    <td class="tg-0pky">1.077</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">9</td>
+    <td class="tg-0pky">$N_{tau}=0$</td>
+    <td class="tg-0pky">2.30e+04</td>
+    <td class="tg-0pky">2.15e+04</td>
+    <td class="tg-0pky">1.070</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">10</td>
+    <td class="tg-0pky">$N_{\gamma}=0$</td>
+    <td class="tg-0pky">2.28e+04</td>
+    <td class="tg-0pky">2.14e+04</td>
+    <td class="tg-0pky">1.067</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">11</td>
+    <td class="tg-0pky">HEM-veto</td>
+    <td class="tg-0pky">2.01e+04</td>
+    <td class="tg-0pky">2.01e+04</td>
+    <td class="tg-0pky">1.001</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky"></td>
+    <td class="tg-0pky"></td>
+    <td class="tg-0pky"></td>
+    <td class="tg-0pky"></td>
+    <td class="tg-0pky"></td>
   </tr>
 </tbody>
 </table>
