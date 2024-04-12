@@ -106,20 +106,20 @@
 <table class="tg">
 <thead>
   <tr>
-    <td class="tg-0pky">Cut Order</td>
-    <td class="tg-0pky">Name</td>
-    <td class="tg-0pky">Data</td>
-    <td class="tg-0pky">MC</td>
-    <td class="tg-0pky">Data/MC</td>
+    <th class="tg-0pky">Cut Order</th>
+    <th class="tg-0pky">Name</th>
+    <th class="tg-0pky">Data</th>
+    <th class="tg-0pky">MC</th>
+    <th class="tg-0pky">Data/MC</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <th class="tg-0pky">0</th>
-    <th class="tg-0pky">NoCut</th>
-    <th class="tg-0pky">1.39e+09</th>
-    <th class="tg-0pky">8.74e+07</th>
-    <th class="tg-0pky">15.933</th>
+    <td class="tg-0pky">0</td>
+    <td class="tg-0pky">NoCut</td>
+    <td class="tg-0pky">1.39e+09</td>
+    <td class="tg-0pky">8.74e+07</td>
+    <td class="tg-0pky">15.933</td>
   </tr>
   <tr>
     <td class="tg-0pky">1</td>
